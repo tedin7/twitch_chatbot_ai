@@ -25,3 +25,7 @@ vocabolario inglese controllato. Conserva identificatori tecnici e dettagli nece
 
 Fonte: [ASD-STE100, Issue 9](https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf).
 Criteri selezionati su 10 sessioni interattive campionate il 2 ottobre 2026.
+
+## Software Craft
+
+Software is art. There is beauty and elegance in code.
